@@ -3,43 +3,56 @@ const viralWorks = [
     id: 'aria',
     name: 'Aria Dreams',
     topic: '系列内容策划',
-    video: '和未来婆婆抢南瓜派',
-    views: '236万',
+    video: '和未来婆婆抢火鸡',
+    file: 'media/aria-web.mp4',
+    poster: 'media/aria-viral.jpg',
+    duration: '0:25',
+    source: 'https://www.instagram.com/reel/DgNctdiq3gw/',
+    views: '106万',
     subtitle: '把家庭关系写成可持续更新的短剧',
     strategy: '用准婆媳关系搭起系列，把节日餐桌、食物和家庭规矩做成可替换的冲突。保留熟悉的角色关系，每集换一个观众能立刻看懂的起因。',
-    evidence: '南瓜派篇约 236 万播放，火鸡篇约 106 万。11.30–12.06 周发 7 条，账号周播放约 586 万，环比增长 250.8%。',
+    evidence: '同系列南瓜派篇约 236 万播放。11.30–12.06 周发 7 条，账号周播放约 586 万，环比增长 250.8%。',
   },
   {
     id: 'gugu',
     name: '咕咕嘎嘎',
     topic: '角色 IP 定位',
     video: '帮人类处理伤口',
+    file: 'media/gugu-web.mp4',
+    poster: 'media/gugu-viral.jpg',
+    duration: '0:15',
+    source: 'https://www.tiktok.com/@medeo_recipe3/video/7624267408584314143',
     views: '200万',
     subtitle: '让同一个角色走进不同的人类场景',
     strategy: '确定小角色认真帮忙的反差，把生活任务写成角色能主动解决的问题。制作上固定角色外观和行为方式，随选题替换任务和道具。',
-    evidence: '处理伤口篇 200 万播放，真实世界抓鱼篇 110 万。',
+    evidence: '同系列「真实世界抓鱼」篇播放量达 110 万。',
   },
   {
     id: 'pet',
     name: '宠物内容矩阵',
     topic: '垂类账号定位',
-    video: '雨夜小狗·金毛',
-    views: '33.3万',
+    video: '宠物天堂',
+    file: 'media/pet-web.mp4',
+    poster: 'media/pet-viral.jpg',
+    duration: '0:15',
+    source: 'https://www.instagram.com/reel/DfCr3fHuFHc/',
     subtitle: '用两个账号承接两种宠物内容需求',
     strategy: '把宠物纪念和宠物搞怪做成独立账号，前者侧重陪伴与治愈，后者用反差和笑点吸引观众。两边分别组织选题和制作模板。',
-    evidence: '《雨夜小狗·金毛》约 33.3 万播放。09.28–10.12，宠物纪念和搞怪账号合计约 170.3 万播放。',
+    evidence: '09.28–10.12，宠物纪念和搞怪账号合计约 170.3 万播放。',
   },
   {
     id: 'worldcup',
-    name: 'Medeo 官号',
-    topic: '热点创意与版本测试',
-    video: '世界杯·亚马尔 × 梅西',
-    views: '93.4万',
+    name: '世界杯热点',
+    topic: 'Medeo 官号 · 热点创意与版本测试',
+    video: '世界杯热点',
+    file: 'media/worldcup-web.mp4',
+    poster: 'media/worldcup-viral.jpg',
+    duration: '0:08',
     subtitle: '把世界杯话题转成一眼能懂的短视频',
     strategy: '围绕亚马尔和梅西设计球场婴儿车的反差画面，并用同题材的 3D 动画版本测试另一种表现方式。',
-    evidence: '代表版本约 93.4 万播放，同题材 3D 动画版本约 4.6 万。',
+    evidence: '同一选题的两条发布成片中，婴儿车篇约 93.4 万播放，奖杯篇约 4.6 万播放。',
   },
-];
+].map(work => ({ ...work, isViral: true }));
 
 const brandWorks = [
   {
@@ -126,6 +139,7 @@ const reviewWorks = [
 ];
 
 const cover = ({ id, poster }) => poster ?? `media/${id}-cover.jpg`;
+const playbackTitle = project => project.isViral ? project.video : project.name;
 const player = document.querySelector('.player');
 const playerContent = player.querySelector('.player-content');
 const playerError = player.querySelector('.player-error');
@@ -134,7 +148,7 @@ let previousFocus;
 function showVideo(project, trigger) {
   if (!project.file) return;
   previousFocus = trigger;
-  player.querySelector('h2').textContent = project.name;
+  player.querySelector('h2').textContent = playbackTitle(project);
   player.classList.toggle('player--landscape', project.art === 'landscape');
   playerError.hidden = true;
   const video = document.createElement('video');
@@ -161,11 +175,7 @@ playerError.querySelector('button').addEventListener('click', () => {
   video.load();
   video.play().catch(() => {});
 });
-player.querySelector('[data-close]').addEventListener('click', () => player.close());
-player.addEventListener('click', event => {
-  if (event.target === player) player.close();
-});
-player.addEventListener('close', () => {
+function closePlayer() {
   const video = playerContent.querySelector('video');
   if (video) {
     video.pause();
@@ -173,7 +183,16 @@ player.addEventListener('close', () => {
     video.load();
   }
   playerContent.replaceChildren();
+  if (player.open) player.close();
   previousFocus?.focus({ preventScroll: true });
+  previousFocus = null;
+}
+player.querySelector('[data-close]').addEventListener('click', closePlayer);
+player.addEventListener('click', event => {
+  if (event.target === player) closePlayer();
+});
+player.addEventListener('close', () => {
+  if (!player.open && playerContent.firstChild) closePlayer();
 });
 
 function playable(project, className) {
@@ -181,7 +200,7 @@ function playable(project, className) {
   control.className = className;
   if (project.file) {
     control.type = 'button';
-    control.setAttribute('aria-label', '播放《' + project.name + '》');
+    control.setAttribute('aria-label', '播放《' + playbackTitle(project) + '》');
     control.setAttribute('aria-haspopup', 'dialog');
   } else {
     control.href = '#' + project.id;
@@ -215,10 +234,21 @@ function addWork(project, grid) {
   details.innerHTML = `
     <p class="eyebrow">${project.topic}</p>
     <h4>${project.name}</h4>
-    ${project.views ? `<p class="showcase-feature">${project.video} · ${project.views}播放</p>` : ''}
+    ${project.isViral && project.name !== project.video ? `<p class="showcase-feature">${project.video}${project.views ? ' · ' + project.views + '播放' : ''}</p>` : ''}
     <p>${project.strategy}</p>
     ${project.evidence ? `<p class="showcase-evidence">${project.evidence}</p>` : ''}
     `;
+  if (project.source) {
+    const source = document.createElement('a');
+    source.className = 'work-source';
+    source.href = project.source;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    const platform = new URL(project.source).hostname === 'www.tiktok.com' ? 'TikTok' : 'Instagram';
+    source.textContent = platform + ' 原帖 ↗';
+    source.setAttribute('aria-label', '在新窗口查看《' + project.video + '》的 ' + platform + ' 原帖');
+    details.append(source);
+  }
   article.append(media, details);
   grid.append(article);
 }
@@ -343,7 +373,7 @@ function initTapeShelf() {
     const label = filters.find(filter => filter.dataset.shelfFilter === group).textContent;
     for (const work of items) {
       const name = shelfNames[work.id];
-      const item = name ? { ...work, name, video: name } : work;
+      const item = name ? { ...work, name } : work;
       const [lettering, skill, color, style, art] = jackets[item.id];
       const image = '<span class="still"><img src="' + (art || cover(item)) + '" alt="" draggable="false"></span>';
       const button = document.createElement('button');

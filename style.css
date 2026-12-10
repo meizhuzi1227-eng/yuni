@@ -238,6 +238,8 @@ nav.work-filters { display: flex; flex-direction: row; align-items: center; flex
 .showcase-copy h4 { margin: 7px 0 11px; font: 500 clamp(1.37rem, 2.7vw, 2.65rem)/1.05 var(--serif); letter-spacing: -.045em; }
 .showcase-copy p:not(.eyebrow) { color: var(--muted); line-height: 1.75; font-size: .85rem; }
 .showcase-copy .showcase-feature, .showcase-copy .showcase-evidence { margin-block: 8px; color: #d6e4fb !important; }
+.work-source { display: inline-block; padding: 9px 0 5px; color: var(--blue); font-size: .8rem; text-underline-offset: 4px; }
+.work-source:hover, .work-source:focus-visible { color: var(--ink); text-decoration: underline; }
 .work-note { margin-top: 22px; }
 
 .highlights { padding-block: clamp(33px, 6vw, 81px) 0; }
