@@ -1,4 +1,4 @@
-.shelf, .topbar .shelf-return, [data-hero="vhs"] .shelf-home { display: none; }
+.shelf, [data-hero="vhs"] .shelf-home { display: none; }
 
 [data-hero="vhs"] .hero {
   --accent: #ff7457;
@@ -15,7 +15,6 @@
 [data-hero="vhs"] .topbar { inset: 32px var(--gutter) auto; align-items: center; }
 [data-hero="vhs"] .topbar nav { flex-direction: row; align-items: center; gap: 1.8vw; }
 [data-hero="vhs"] .topbar nav a { font-size: .91rem; padding: 8px 0; }
-[data-hero="vhs"] .topbar .shelf-return { display: block; color: #acb3c1; }
 [data-hero="vhs"] .wordmark { font-size: 3.25rem; }
 [data-hero="vhs"] .wordmark span { color: var(--accent); }
 [data-hero="vhs"] .hero-copy { position: static; padding-right: 2vw; }
