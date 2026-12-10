@@ -7,14 +7,14 @@
   <meta name="description" content="郁美婷的求职作品集，方向为 AIGC 内容运营与 AI 产品运营，涵盖海外内容增长、ToB 工作流定制、品牌商业化制作和产品内容运营。">
   <meta name="theme-color" content="#0a0c11">
   <title>郁美婷 Yuni — AIGC 内容运营与 AI 产品运营</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=1210-play">
   <link rel="stylesheet" href="hero-shelf.css">
   <script>
     if (new URLSearchParams(location.search).get('hero') !== 'portrait') {
       document.documentElement.dataset.hero = 'vhs';
     }
   </script>
-  <script src="site.js" defer></script>
+  <script src="site.js?v=1210-play" defer></script>
 </head>
 <body>
   <a class="skip" href="#projects">跳到项目案例</a>
@@ -319,19 +319,15 @@
           <div class="showcase-grid" data-works="review"></div>
         </section>
       </div>
-      <noscript><p>原片链接</p><ul>
-        <li><a href="https://www.youtube.com/watch?v=tPTTJjDULsA">小预算，拍出品牌大片</a></li>
-        <li><a href="https://www.youtube.com/watch?v=S-5oTGfGbBM">用 AI 把热点变成自己的内容</a></li>
+      <noscript><p>站内视频</p><ul>
+        <li><a href="media/brand-budget-web.mp4">小预算，拍出品牌大片</a></li>
+        <li><a href="media/brand-trend-web.mp4">用 AI 把热点变成自己的内容</a></li>
+        <li><a href="media/christmas-avatars-web.mp4">圣诞爱情短片</a></li>
+        <li><a href="media/floating-ad-web.mp4">悬浮咖啡产品广告</a></li>
+        <li><a href="media/aria-christmas-web.mp4">Aria Dreams · 欢迎加入这个家</a></li>
+        <li><a href="media/aria-goth-web.mp4">Aria Dreams · 奶奶的哥特改造</a></li>
         <li><a href="media/model-match-web.mp4">GPT-6 Sol 与 Fable5.1 对比</a></li>
-        <li><a href="https://www.instagram.com/p/DfptqNMBAAv/">Seedance 2.5 · 宠物 K-pop MV</a></li>
-        <li><a href="https://www.instagram.com/p/DgfZrdDBdM3/">圣诞爱情短片</a></li>
-        <li><a href="https://www.instagram.com/p/DgNSOBkhQZd/">悬浮咖啡产品广告</a></li>
-        <li><a href="https://www.instagram.com/aria._.dreams/reel/DgpyKoXBiwz/">Aria Dreams · 欢迎加入这个家</a></li>
-        <li><a href="https://www.instagram.com/aria._.dreams/reel/DgnNVReOGen/">Aria Dreams · 奶奶的哥特改造</a></li>
-        <li><a href="https://www.instagram.com/reel/DgXwdjDMwDj/">和未来婆婆抢南瓜派</a></li>
-        <li><a href="https://www.tiktok.com/@medeo_recipe3/video/7624267408584314143">帮人类处理伤口</a></li>
-        <li><a href="https://www.instagram.com/reel/DdBuMGwDJy4/">雨夜小狗·金毛</a></li>
-        <li><a href="https://www.tiktok.com/@medeo_ai/video/7664010066814651666">世界杯·亚马尔 × 梅西</a></li>
+        <li><a href="media/pet-mv-web.mp4">Seedance 2.5 · 宠物 K-pop MV</a></li>
       </ul></noscript>
     </section>
     <section class="about wrap" id="about" aria-labelledby="about-title">
@@ -368,7 +364,7 @@
   <dialog class="player" aria-labelledby="player-title">
     <div class="player-top"><h2 id="player-title"></h2><button type="button" data-close aria-label="关闭播放器">×</button></div>
     <div class="player-content"></div>
-    <a class="original" target="_blank" rel="noopener noreferrer" hidden>打开平台原帖 ↗</a>
+    <div class="player-error" role="status" hidden>视频加载失败，请检查网络后重试。<button type="button">重新加载</button></div>
   </dialog>
 </body>
 </html>

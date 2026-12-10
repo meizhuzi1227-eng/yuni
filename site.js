@@ -8,10 +8,6 @@ const viralWorks = [
     subtitle: '把家庭关系写成可持续更新的短剧',
     strategy: '用准婆媳关系搭起系列，把节日餐桌、食物和家庭规矩做成可替换的冲突。保留熟悉的角色关系，每集换一个观众能立刻看懂的起因。',
     evidence: '南瓜派篇约 236 万播放，火鸡篇约 106 万。11.30–12.06 周发 7 条，账号周播放约 586 万，环比增长 250.8%。',
-    platform: 'Instagram',
-    url: 'https://www.instagram.com/reel/DgXwdjDMwDj/',
-    embed: 'https://www.instagram.com/reel/DgXwdjDMwDj/embed/',
-    extra: ['和未来婆婆抢火鸡', 'https://www.instagram.com/reel/DgNctdiq3gw/'],
   },
   {
     id: 'gugu',
@@ -22,9 +18,6 @@ const viralWorks = [
     subtitle: '让同一个角色走进不同的人类场景',
     strategy: '确定小角色认真帮忙的反差，把生活任务写成角色能主动解决的问题。制作上固定角色外观和行为方式，随选题替换任务和道具。',
     evidence: '处理伤口篇 200 万播放，真实世界抓鱼篇 110 万。',
-    platform: 'TikTok',
-    url: 'https://www.tiktok.com/@medeo_recipe3/video/7624267408584314143',
-    extra: ['真实世界抓鱼', 'https://www.tiktok.com/@medeo_recipe3/video/7634810741693943070'],
   },
   {
     id: 'pet',
@@ -35,10 +28,6 @@ const viralWorks = [
     subtitle: '用两个账号承接两种宠物内容需求',
     strategy: '把宠物纪念和宠物搞怪做成独立账号，前者侧重陪伴与治愈，后者用反差和笑点吸引观众。两边分别组织选题和制作模板。',
     evidence: '《雨夜小狗·金毛》约 33.3 万播放。09.28–10.12，宠物纪念和搞怪账号合计约 170.3 万播放。',
-    platform: 'Instagram',
-    url: 'https://www.instagram.com/reel/DdBuMGwDJy4/',
-    embed: 'https://www.instagram.com/reel/DdBuMGwDJy4/embed/',
-    extra: ['宠物天堂·边牧', 'https://www.instagram.com/reel/DcsSQlBu2Zi/'],
   },
   {
     id: 'worldcup',
@@ -49,33 +38,28 @@ const viralWorks = [
     subtitle: '把世界杯话题转成一眼能懂的短视频',
     strategy: '围绕亚马尔和梅西设计球场婴儿车的反差画面，并用同题材的 3D 动画版本测试另一种表现方式。',
     evidence: '代表版本约 93.4 万播放，同题材 3D 动画版本约 4.6 万。',
-    platform: 'TikTok',
-    url: 'https://www.tiktok.com/@medeo_ai/video/7664010066814651666',
-    extra: ['查看 3D 动画版本', 'https://www.tiktok.com/@medeo_ai/video/7663917285559618824'],
   },
 ];
 
 const brandWorks = [
   {
     id: 'brand-budget',
+    file: 'media/brand-budget-web.mp4',
+    duration: '1:16',
     name: '小预算，拍出品牌大片',
     topic: 'Medeo 官号 · 品牌宣传',
     video: 'Tiny budget? Make it look expensive with Medeo!',
     strategy: '从低预算的广告需求出发，用不同商业视觉场景展现 Medeo Recipe 的生成效果。',
-    platform: 'YouTube',
-    url: 'https://www.youtube.com/watch?v=tPTTJjDULsA',
-    embed: 'https://www.youtube-nocookie.com/embed/tPTTJjDULsA',
     art: 'landscape',
   },
   {
     id: 'brand-trend',
+    file: 'media/brand-trend-web.mp4',
+    duration: '0:38',
     name: '用 AI 把热点变成自己的内容',
     topic: 'Medeo 官号 · 品牌宣传',
     video: 'See a Trend You Love? Make Your Own with AI',
     strategy: '以热门内容为起点，呈现 Medeo Creative OS 从趋势发现、制作到社媒发布的使用场景。',
-    platform: 'YouTube',
-    url: 'https://www.youtube.com/watch?v=S-5oTGfGbBM',
-    embed: 'https://www.youtube-nocookie.com/embed/S-5oTGfGbBM',
     art: 'landscape',
   },
 ];
@@ -87,9 +71,8 @@ const avatarWorks = [
     topic: 'Medeo 官号 · 数字演员演示',
     video: '圣诞爱情短片',
     strategy: '把角色参考和最终画面放在一起，展示数字演员在节日剧情中的造型、表情与互动。',
-    platform: 'Instagram',
-    url: 'https://www.instagram.com/p/DgfZrdDBdM3/',
     file: 'media/christmas-avatars-web.mp4',
+    duration: '0:28',
   },
   {
     id: 'floating-ad',
@@ -97,9 +80,8 @@ const avatarWorks = [
     topic: 'Medeo 官号 · 数字演员广告',
     video: '悬浮咖啡产品广告',
     strategy: '将人物与产品参考转化为广告画面，展示数字演员如何通过动作带出悬浮产品。',
-    platform: 'Instagram',
-    url: 'https://www.instagram.com/p/DgNSOBkhQZd/',
     file: 'media/floating-ad-web.mp4',
+    duration: '0:12',
   },
   {
     id: 'aria-christmas',
@@ -107,9 +89,8 @@ const avatarWorks = [
     topic: 'Aria Dreams · 数字人剧情演绎',
     video: 'Aria Dreams · 欢迎加入这个家',
     strategy: '用节日团聚场景展示数字演员的对白、反应和人物关系。',
-    platform: 'Instagram',
-    url: 'https://www.instagram.com/aria._.dreams/reel/DgpyKoXBiwz/',
     file: 'media/aria-christmas-web.mp4',
+    duration: '0:30',
   },
   {
     id: 'aria-goth',
@@ -117,9 +98,8 @@ const avatarWorks = [
     topic: 'Aria Dreams · 数字人角色造型',
     video: 'Aria Dreams · 奶奶的哥特改造',
     strategy: '围绕祖孙互动安排造型反差，用服化、表情和动作让角色变化推动剧情。',
-    platform: 'Instagram',
-    url: 'https://www.instagram.com/aria._.dreams/reel/DgnNVReOGen/',
     file: 'media/aria-goth-web.mp4',
+    duration: '0:29',
   },
 ];
 
@@ -131,6 +111,7 @@ const reviewWorks = [
     video: 'GPT-6 Sol 与 Fable5.1 对比',
     strategy: '并排展示同一水墨动作主题下的两版成片，便于对照角色动作、画面风格与镜头表现。',
     file: 'media/model-match-web.mp4',
+    duration: '0:30',
     art: 'landscape',
   },
   {
@@ -139,69 +120,72 @@ const reviewWorks = [
     topic: 'Medeo 官号 · 模型应用测试',
     video: 'Seedance 2.5 · 宠物 K-pop MV',
     strategy: '并列展示分镜、提示词与生成片段，呈现同一个宠物角色在不同舞台镜头里的造型与动作。',
-    platform: 'Instagram',
-    url: 'https://www.instagram.com/p/DfptqNMBAAv/',
     file: 'media/pet-mv-web.mp4',
+    duration: '0:30',
   },
 ];
 
 const cover = ({ id, poster }) => poster ?? `media/${id}-cover.jpg`;
 const player = document.querySelector('.player');
 const playerContent = player.querySelector('.player-content');
-const original = player.querySelector('.original');
+const playerError = player.querySelector('.player-error');
 let previousFocus;
 
 function showVideo(project, trigger) {
+  if (!project.file) return;
   previousFocus = trigger;
-  player.querySelector('h2').textContent = project.video;
+  player.querySelector('h2').textContent = project.name;
   player.classList.toggle('player--landscape', project.art === 'landscape');
-  original.hidden = !project.url;
-  if (project.url) {
-    original.href = project.url;
-    original.textContent = `在 ${project.platform} 打开原帖 ↗`;
-  }
-  let medium;
-  if (project.file) {
-    medium = document.createElement('video');
-    medium.src = project.file;
-    medium.poster = cover(project);
-    medium.controls = true;
-    medium.playsInline = true;
-    medium.preload = 'metadata';
-    medium.setAttribute('aria-label', project.video);
-  } else {
-    medium = document.createElement('iframe');
-    medium.src = project.embed;
-    medium.title = `${project.platform} 播放器 · ${project.video}`;
-    medium.allow = 'fullscreen; encrypted-media; picture-in-picture';
-    medium.allowFullscreen = true;
-    medium.referrerPolicy = 'strict-origin-when-cross-origin';
-  }
-  playerContent.append(medium);
+  playerError.hidden = true;
+  const video = document.createElement('video');
+  video.controls = true;
+  video.playsInline = true;
+  video.preload = 'metadata';
+  video.poster = cover(project);
+  video.setAttribute('aria-label', project.video);
+  video.addEventListener('error', () => {
+    if (video.isConnected) playerError.hidden = false;
+  });
+  video.addEventListener('playing', () => { playerError.hidden = true; });
+  video.src = project.file;
+  playerContent.replaceChildren(video);
   player.showModal();
-  if (project.file) medium.play().catch(() => {});
+  // Keep the user gesture for mobile playback. Native controls remain available.
+  video.play().catch(() => {});
 }
 
+playerError.querySelector('button').addEventListener('click', () => {
+  const video = playerContent.querySelector('video');
+  if (!video) return;
+  playerError.hidden = true;
+  video.load();
+  video.play().catch(() => {});
+});
 player.querySelector('[data-close]').addEventListener('click', () => player.close());
 player.addEventListener('click', event => {
   if (event.target === player) player.close();
 });
 player.addEventListener('close', () => {
+  const video = playerContent.querySelector('video');
+  if (video) {
+    video.pause();
+    video.removeAttribute('src');
+    video.load();
+  }
   playerContent.replaceChildren();
-  previousFocus?.focus();
+  previousFocus?.focus({ preventScroll: true });
 });
 
 function playable(project, className) {
-  const inPage = project.embed || project.file;
-  const control = document.createElement(inPage ? 'button' : 'a');
+  const control = document.createElement(project.file ? 'button' : 'a');
   control.className = className;
-  control.setAttribute('aria-label', `播放《${project.video}》`);
-  if (inPage) {
+  if (project.file) {
     control.type = 'button';
+    control.setAttribute('aria-label', '播放《' + project.name + '》');
+    control.setAttribute('aria-haspopup', 'dialog');
   } else {
-    control.href = project.url;
-    control.target = '_blank';
-    control.rel = 'noopener noreferrer';
+    control.href = '#' + project.id;
+    control.setAttribute('aria-label', '查看图文案例《' + project.name + '》');
   }
   return control;
 }
@@ -210,9 +194,22 @@ function addWork(project, grid) {
   const article = document.createElement('article');
   article.className = 'showcase';
   article.id = project.id;
-  const media = playable(project, `showcase-art ${project.art === 'landscape' ? 'showcase-art--landscape' : ''}`);
-  media.style.setProperty('--cover', `url('${cover(project)}')`);
-  media.innerHTML = `<img src="${cover(project)}" alt="" loading="lazy"><span class="play-icon" aria-hidden="true">▶</span>`;
+  const media = project.file ? playable(project, 'showcase-art') : document.createElement('div');
+  if (!project.file) media.className = 'showcase-art';
+  if (project.art === 'landscape') media.classList.add('showcase-art--landscape');
+  media.style.setProperty('--cover', "url('" + cover(project) + "')");
+  const poster = new Image();
+  poster.alt = project.file ? '' : project.video;
+  poster.loading = 'lazy';
+  poster.src = cover(project);
+  const badge = document.createElement('span');
+  badge.className = 'media-badge';
+  badge.textContent = project.file ? project.duration : '图文案例';
+  media.append(poster, badge);
+  if (project.file) {
+    media.insertAdjacentHTML('beforeend', '<span class="play-icon" aria-hidden="true">▶</span>');
+    media.addEventListener('click', () => showVideo(project, media));
+  }
   const details = document.createElement('div');
   details.className = 'showcase-copy';
   details.innerHTML = `
@@ -221,13 +218,7 @@ function addWork(project, grid) {
     ${project.views ? `<p class="showcase-feature">${project.video} · ${project.views}播放</p>` : ''}
     <p>${project.strategy}</p>
     ${project.evidence ? `<p class="showcase-evidence">${project.evidence}</p>` : ''}
-    <div class="case-links">
-      ${project.url ? `<a href="${project.url}" target="_blank" rel="noopener noreferrer">${project.platform} 原片 ↗</a>` : ''}
-      ${project.extra ? `<a href="${project.extra[1]}" target="_blank" rel="noopener noreferrer">${project.extra[0]} ↗</a>` : ''}
-    </div>`;
-  if (project.file || project.embed) {
-    media.addEventListener('click', () => showVideo(project, media));
-  }
+    `;
   article.append(media, details);
   grid.append(article);
 }
@@ -450,14 +441,14 @@ function initTapeShelf() {
     actions.append(detail, action);
     if (group !== 'project') {
       action.addEventListener('click', () => filterWorks(group));
-      const play = playable(item, 'tape-play');
-      if (item.file || item.embed) {
+      if (item.file) {
+        const play = playable(item, 'tape-play');
         play.textContent = '播放作品';
         play.addEventListener('click', () => showVideo(item, play));
+        actions.append(play);
       } else {
-        play.textContent = '在 ' + item.platform + ' 观看';
+        action.textContent = '查看图文案例';
       }
-      actions.append(play);
     }
   }
 
@@ -523,7 +514,7 @@ function initRing() {
     card.addEventListener('click', event => {
       if (wasDragged) {
         event.preventDefault();
-      } else if (project.embed || project.file) {
+      } else if (project.file) {
         showVideo(project, card);
       }
     });
